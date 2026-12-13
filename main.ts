@@ -17,3 +17,4 @@ Rest in a dark drawer 14 days, rolling once a day, then spray.
 Tip: patch-test on your inner wrist and avoid spraying in direct sunlight.`;
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", entry, "utf8");
+// Quiet mornings teach the hand to move gently and wait.
